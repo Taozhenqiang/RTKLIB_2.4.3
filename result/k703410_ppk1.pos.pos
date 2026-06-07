@@ -1,0 +1,24 @@
+% program   : RTKLIB ver.2.4.3
+% inp file  : E:\Navigation_Learn\user data\20241206\k70\k701206.24o
+% inp file  : E:\Navigation_Learn\user data\20241206\base\chc1206_base.24o
+% inp file  : E:\Navigation_Learn\user data\20241206\brdm3410.24p
+% obs start : 2024/12/06 07:22:39.0 GPST (week2343 458559.0s)
+% obs end   : 2024/12/06 08:24:54.0 GPST (week2343 462294.0s)
+% pos mode  : Static
+% freqs     : L1+2
+% solution  : Forward
+% elev mask : 20.0 deg
+% dynamics  : off
+% tidecorr  : off
+% ionos opt : Broadcast
+% tropo opt : Saastamoinen
+% ephemeris : Broadcast
+% navi sys  : GPS BDS
+% amb res   : Instantaneous
+% val thres : 3.0
+% antenna1  :                       ( 0.0000  0.0000  0.0000)
+% antenna2  :                       ( 0.0000  0.0000  0.0000)
+% ref pos   : -2408832.4140  4698172.5347  3566554.2880
+%
+% (x/y/z-ecef=WGS84,Q=1:fix,2:float,3:sbas,4:dgps,5:single,6:ppp,ns=# of satellites)
+%  GPST              x-ecef(m)      y-ecef(m)      z-ecef(m)   Q  ns   sdx(m)   sdy(m)   sdz(m)  sdxy(m)  sdyz(m)  sdzx(m) age(s)  ratio
